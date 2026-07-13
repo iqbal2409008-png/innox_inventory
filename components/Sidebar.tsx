@@ -52,6 +52,15 @@ export default function Sidebar() {
           💰 Sales
         </Link>
       </nav>
+      <Link href="/kits">
+  Kit Builder
+</Link>
+<Link
+  href="/kit-sales"
+  className="..."
+>
+  Kit Sales
+</Link>
 
       {/* LOGOUT */}
       <button
